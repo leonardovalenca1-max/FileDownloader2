@@ -1,0 +1,5 @@
+{
+  "name": "HoodieBot Commander",
+  "description": "A dashboard for managing and monitoring the Hoodie Analytics automated data extraction agent, featuring live execution logs, secure configuration, and AI-powered market analysis.",
+  "requestFramePermissions": []
+}
